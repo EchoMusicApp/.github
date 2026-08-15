@@ -16,3 +16,7 @@ In compliance, the following actions were taken:
 - Distribution of the application was stopped
 - Backend services and APIs were shut down
 - The repository was deleted
+
+## Try My Other Projects
+
+If you're on a Mac, check out **Net Bar** — a minimal, native system monitor that lives in your menu bar. Actively maintained and available at [netbar.xyz](https://netbar.xyz).
