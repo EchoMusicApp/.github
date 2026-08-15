@@ -1,85 +1,18 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/EchoMusicApp/Echo-Music/refs/heads/main/assets/Echo_github.png" alt="Echo Music Logo" width="140"/>
+# Echo Music (Discontinued)
 
-  <h1>Echo Music</h1>
-  <p><strong>An open-source music streaming ecosystem for Android and Desktop.</strong></p>
-    <a href="https://trendshift.io/repositories/15844" target="_blank">
-    <img src="https://trendshift.io/api/badge/repositories/15844" alt="Trendshift" width="250" height="55"/>
-  </a>
-</div>
+This project is no longer active.
 
-## Overview
+## Status
 
-Echo Music delivers a complete, ad-free music listening experience across Android and Desktop. It integrates streaming, offline playback, real-time synchronized lyrics, and playlist management into a cohesive and refined platform.
+Echo Music has been permanently discontinued as of August 2026. All associated services have been taken offline and the repository has been deleted.
 
-The **Android** app is built with Kotlin, following standard Android architectural practices. The **Desktop** app is built with Flutter, providing a unified codebase across Windows, macOS, and Linux. Both projects emphasize clean architecture, long-term maintainability, and community-driven development.
+## Reason
 
----
+The project was discontinued following a copyright takedown notice regarding unauthorized use and distribution of copyrighted audio content through the platform.
 
-## Projects
+In compliance, the following actions were taken:
 
-### Android
-Built with Kotlin and the Android SDK. Provides streaming access to a large music catalog with robust offline and background playback support.
-
-- Clean, maintainable architecture
-- Background playback with system media controls
-- Real-time synchronized lyrics
-- Offline download and playback
-- Gradle-based build system
-
-→ [Echo Music Android](https://github.com/iad1tya/Echo-Music)
-
-### Desktop
-Built with Flutter for cross-platform support across Windows, macOS, and Linux from a single codebase.
-
-- Responsive, modern UI
-- Consistent playback across platforms
-- Scalable state management
-- Standard Flutter tooling and package system
-
-→ [Echo Music Desktop](https://github.com/EchoMusicApp/Echo-Music-Desktop)
-
----
-
-## Building
-
-### Android
-1. Clone the repository and open it in Android Studio.
-2. Install the required Android SDK versions.
-3. Configure any external services as described in the repository docs.
-4. Build via Gradle to generate debug or release APKs.
-
-### Desktop (Flutter)
-1. Install the latest stable Flutter with desktop support enabled.
-2. Clone the desktop repository and run `flutter pub get`.
-3. Use `flutter run` or the platform-specific build command to generate an executable.
-
-Detailed instructions are available within each respective repository.
-
----
-
-## Special Thanks
-
-Echo Music was made possible with inspiration and reference from these open-source projects:
-
-### Android
-| Project | Link |
-|---------|------|
-| Metrolist | [github.com/MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist) |
-| Better Lyrics | [better-lyrics.boidu.dev](https://better-lyrics.boidu.dev/) |
-| SimpMusic | [github.com/maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic) |
-| Music Recognizer | [github.com/aleksey-saenko/MusicRecognizer](https://github.com/aleksey-saenko/MusicRecognizer) |
-
-### Desktop
-| Project | Link |
-|---------|------|
-| Gyawun Music | [github.com/sheikhhaziq/gyawun_music](https://github.com/sheikhhaziq/gyawun_music) |
-
----
-
-## License
-
-Echo Music is distributed under the **GNU General Public License v3.0 (GPL-3.0)**. All derivative works must remain open under the same terms. See the `LICENSE` file in each repository for full details.
-
-
-
+- All infringing content was removed
+- Distribution of the application was stopped
+- Backend services and APIs were shut down
+- The repository was deleted
