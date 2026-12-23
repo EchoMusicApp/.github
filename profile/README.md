@@ -1,47 +1,53 @@
-# Echo Music
+<p align="center">
+  <img src="https://raw.githubusercontent.com/EchoMusicApp/Echo-Music/main/assets/banner.png" alt="Echo Music" width="100%">
+</p>
 
-A free, open-source YouTube Music client for Android, with a native desktop
-client and official audio extensions.
+<p align="center">
+  <b>A free, open-source YouTube Music client for Android — with a native desktop client and official audio extensions.</b>
+</p>
 
-Echo Music delivers a premium listening experience using YouTube Music's
-library — ad-free streaming, synced lyrics, offline playback, and a clean,
-intuitive interface.
+<p align="center">
+  <a href="https://echomusic.fun">Website</a> ·
+  <a href="https://github.com/EchoMusicApp/Echo-Music">Android</a> ·
+  <a href="https://github.com/EchoMusicApp/Desktop">Desktop</a> ·
+  <a href="https://discord.gg/Xt5hgsJJuA">Discord</a> ·
+  <a href="https://support.iad1tya.cyou">Support</a>
+</p>
+
+---
 
 ## Projects
 
-| Project | Description |
+| Project | What it is |
 | --- | --- |
-| [Echo Music](https://github.com/EchoMusicApp/Echo-Music) | The Android app, built with Kotlin and Jetpack Compose |
-| [Echo Music Desktop](https://github.com/EchoMusicApp/Desktop) | Native desktop client for macOS, Windows and Linux, built in Go |
-| [Lossless Extension](https://github.com/EchoMusicApp/lossless-extension) | Self-hosted lossless audio addon for Echo Music |
-| [320 kbps Extension](https://github.com/EchoMusicApp/320kbs-extension) | Stream at up to 320 kbps via your own Cloudflare Worker |
+| **[Echo Music](https://github.com/EchoMusicApp/Echo-Music)** | Android app — ad-free streaming, synced lyrics, offline playback. Kotlin + Jetpack Compose |
+| **[Echo Music Desktop](https://github.com/EchoMusicApp/Desktop)** | Native desktop client for macOS, Windows and Linux. Built in Go |
+| **[Lossless Extension](https://github.com/EchoMusicApp/lossless-extension)** | Self-hosted lossless (FLAC / Hi-Res) audio addon |
+| **[320 kbps Extension](https://github.com/EchoMusicApp/320kbs-extension)** | Stream at up to 320 kbps via your own Cloudflare Worker |
 
-Android and Desktop stay in sync over your local Wi-Fi network with
-**Echo Connect** — no cloud servers involved.
+Android and Desktop stay in sync over your local Wi-Fi with **Echo Connect** — no cloud servers.
 
 ## Get Echo Music
 
-- **Android:** download the latest release from [echomusic.fun](https://echomusic.fun)
-- **Desktop:** get it from [desktop.echomusic.fun](https://desktop.echomusic.fun)
+- **Android:** [echomusic.fun](https://echomusic.fun)
+- **Desktop:** [desktop.echomusic.fun](https://desktop.echomusic.fun)
 
-## Community
+## Community & Contributing
 
 - **Discord:** [Join the Echo Music Discord server](https://discord.gg/Xt5hgsJJuA) for support, announcements and discussion
-- **Bugs and features:** open an issue in the relevant repository above
-- **Security:** please report vulnerabilities privately — see our [security policy](https://github.com/EchoMusicApp/.github/blob/main/SECURITY.md)
+- **Bugs & features:** open an issue in the relevant repository, following its template
+- **Contributing:** start with the [contributing guide](https://github.com/EchoMusicApp/.github/blob/main/CONTRIBUTING.md)
+- **Security:** report vulnerabilities privately — see the [security policy](https://github.com/EchoMusicApp/.github/blob/main/SECURITY.md)
 
-## Contributing
+## Support the Project
 
-Contributions are welcome across all projects. Start with the
-[contributing guide](https://github.com/EchoMusicApp/.github/blob/main/CONTRIBUTING.md),
-then check the repository you want to work on for its own setup instructions.
+Echo Music is free and open source. Support development via
+[Buy Me a Coffee](https://buymeacoffee.com/iad1tya) ·
+[GitHub Sponsors](https://github.com/sponsors/iad1tya) ·
+[support.iad1tya.cyou](https://support.iad1tya.cyou)
 
-## Support the project
+---
 
-Echo Music is free and open source. If it is useful to you, you can support
-development via [Buy Me a Coffee](https://buymeacoffee.com/iad1tya),
-[GitHub Sponsors](https://github.com/sponsors/iad1tya) or
-[support.iad1tya.cyou](https://support.iad1tya.cyou).
-
-Echo Music is an independent open-source project and is not affiliated with,
-endorsed by, or sponsored by YouTube, YouTube Music, Google LLC, or Alphabet Inc.
+<p align="center">
+  <sub>Echo Music is an independent open-source project, not affiliated with YouTube, YouTube Music, Google LLC, or Alphabet Inc.</sub>
+</p>
