@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/EchoMusicApp/Echo-Music/main/assets/banner.png" alt="Echo Music" width="100%">
+  <img src="https://i.ibb.co/pvLJJrNP/Untitled-07-November-2026-at-21-43-29-2.png" alt="Echo Music" width="100%">
 </p>
 
 <p align="center">
