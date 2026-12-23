@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reporting. Please search existing issues first to avoid duplicates.
+        Thanks for reporting. Please search existing issues first to avoid duplicates. Every field is required, including a screenshot or screen recording — incomplete reports are closed.
         For support questions, ask on [Discord](https://discord.gg/Xt5hgsJJuA) instead.
   - type: textarea
     id: description
@@ -48,5 +48,12 @@ body:
   - type: textarea
     id: logs
     attributes:
-      label: Logs or screenshots (optional)
-      description: Relevant logs, stack traces or screenshots. Remove personal information first.
+      label: Screenshots or screen recording
+      description: Required. Drag and drop a screenshot or screen recording showing the bug.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs (optional)
+      description: Relevant logs or stack traces. Remove personal information first.
