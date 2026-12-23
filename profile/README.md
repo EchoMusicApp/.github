@@ -6,15 +6,13 @@
   <b>A free, open-source YouTube Music client for Android — with a native desktop client and official audio extensions.</b>
 </p>
 
-<p align="center">
-  <a href="https://echomusic.fun">Website</a>,
-  <a href="https://github.com/EchoMusicApp/Echo-Music">Android</a>,
-  <a href="https://github.com/EchoMusicApp/Desktop">Desktop</a>,
-  <a href="https://discord.gg/Xt5hgsJJuA">Discord</a>,
-  <a href="https://support.iad1tya.cyou">Support</a>
-</p>
+## Links
 
----
+- **Website:** [echomusic.fun](https://echomusic.fun)
+- **Android:** [EchoMusicApp/Echo-Music](https://github.com/EchoMusicApp/Echo-Music)
+- **Desktop:** [EchoMusicApp/Desktop](https://github.com/EchoMusicApp/Desktop)
+- **Discord:** [Join the Echo Music Discord server](https://discord.gg/Xt5hgsJJuA)
+- **Support:** [support.iad1tya.cyou](https://support.iad1tya.cyou)
 
 ## Projects
 
@@ -41,10 +39,11 @@ Android and Desktop stay in sync over your local Wi-Fi with **Echo Connect** —
 
 ## Support the Project
 
-Echo Music is free and open source. Support development via
-[Buy Me a Coffee](https://buymeacoffee.com/iad1tya),
-[GitHub Sponsors](https://github.com/sponsors/iad1tya),
-[support.iad1tya.cyou](https://support.iad1tya.cyou)
+Echo Music is free and open source. Support development via:
+
+- **Buy Me a Coffee:** [buymeacoffee.com/iad1tya](https://buymeacoffee.com/iad1tya)
+- **GitHub Sponsors:** [github.com/sponsors/iad1tya](https://github.com/sponsors/iad1tya)
+- **Support page:** [support.iad1tya.cyou](https://support.iad1tya.cyou)
 
 ---
 
