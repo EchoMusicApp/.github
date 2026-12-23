@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Discord community
+    url: https://discord.gg/Xt5hgsJJuA
+    about: Support questions, setup help and general discussion
+  - name: Security vulnerability
+    url: https://github.com/EchoMusicApp/.github/blob/main/SECURITY.md
+    about: Report security issues privately — never in a public issue
